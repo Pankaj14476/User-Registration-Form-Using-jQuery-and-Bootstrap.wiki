@@ -142,4 +142,4 @@ First of all bootstrap offers a couple of helper classes which we can manually a
  ## Conclusion
 Finally,our User Registration Form is created and ready to be deployed.
 
-> Link To Our Project:[Use Form](https://pankaj14476.github.io/User-Registration-Form-Using-jQuery-and-Bootstrap/)
+> Link To Our Project:[User Registration Form](https://pankaj14476.github.io/User-Registration-Form-Using-jQuery-and-Bootstrap/)

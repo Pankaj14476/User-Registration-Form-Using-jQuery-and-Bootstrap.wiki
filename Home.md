@@ -50,3 +50,5 @@ It's actually pretty straight forward first of all we add the form element not s
 
 Now we probably also want to have some labels to give the user an idea of what we actually want to get so we could add a label here for an element with the ID user name, so let's add that ID here too and this is not required by bootstrap this just semantically makes sense here and let's add another label in front of the password for an element with the ID password so let's add this ID here.
 Also add ID first name and last name along and keep it optional.Further add a checkbox of Terms and Conditions page and make it mandatory.
+
+****Tip:Create div’s of class “form-group” for every different ID’s.

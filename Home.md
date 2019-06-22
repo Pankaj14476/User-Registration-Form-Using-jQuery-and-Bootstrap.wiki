@@ -1,5 +1,7 @@
 # Welcome to the User-Registration-Form-Using-jQuery-and-Bootstrap
-# Building A User Input Form Using Bootstrap and jQuery
+
+## Building A User Input Form Using Bootstrap and jQuery
+
 **QUICK SUMMARY**
 
 The speed of development is one of its major advantages. If you want to develop an application or a website promptly, it is imperative to consider using Bootstrap. It helps to save your coding effort by offering less CSS functionality and pre-built blocks of code rather than structuring code from the scratch.This article aims to help you avoid mistakes and assist you with building your own User Input Form.
@@ -45,7 +47,7 @@ Now we're going to create a Bootstrap template of User Registration Form by incl
 
 It's actually pretty straight forward first of all we add the form element not strictly required for bootstrap but semantically it makes sense to create a HTML form I guess and in there a typical form obviously has some inputs.let's say we add an input element type text and we could give that some name like maybe user name whatever you want to fetch eventually with that input and we could have another input maybe off type password and we could well fetch the user password so this would be like a typical standard form.
 
-Tip: Create a basic HTML form and add CSS and Bootstrap links to it
+* Tip: Create a basic HTML form and add CSS and Bootstrap links to it
 
 ![HTML 5](https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-html/sta-je-html.jpg)
 

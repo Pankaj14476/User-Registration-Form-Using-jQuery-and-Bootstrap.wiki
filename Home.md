@@ -46,4 +46,4 @@ Now we're going to create a Bootstrap template of User Registration Form by incl
 It's actually pretty straight forward first of all we add the form element not strictly required for bootstrap but semantically it makes sense to create a HTML form I guess and in there a typical form obviously has some inputs.let's say we add an input element type text and we could give that some name like maybe user name whatever you want to fetch eventually with that input and we could have another input maybe off type password and we could well fetch the user password so this would be like a typical standard form.
 
 ### Create a basic HTML form and add CSS and Bootstrap links to it
-https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-html/sta-je-html.jpg
+![HTML 5](https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-html/sta-je-html.jpg)

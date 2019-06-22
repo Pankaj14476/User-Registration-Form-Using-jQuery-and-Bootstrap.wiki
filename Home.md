@@ -51,4 +51,53 @@ It's actually pretty straight forward first of all we add the form element not s
 Now we probably also want to have some labels to give the user an idea of what we actually want to get so we could add a label here for an element with the ID user name, so let's add that ID here too and this is not required by bootstrap this just semantically makes sense here and let's add another label in front of the password for an element with the ID password so let's add this ID here.
 Also add ID first name and last name along and keep it optional.Further add a checkbox of Terms and Conditions page and make it mandatory.
 
-* Tip:Create div’s of class “form-group” for every different ID’s.
+### Tip:Create div’s of class “form-group” for every different ID’s.
+![Div's](https://i.stack.imgur.com/KvsHF.png)
+
+> Text Styles properties that you can define within a text style:
+
+Font size
+Font weight
+Line-height
+Letter spacing
+
+### BUTTONS!
+Every system has different types of buttons to represent the importance of the actions. You can start having both primary and secondary buttons with only texts and one size, but the reality is that you’ll probably end up having to maintain something like this:
+
+2 color types (Primary | Secondary)
+2 sizes of buttons (Regular | Small)
+4 content types (Text Only | Icon Only | Text + Icon right | Icon Left + Text)
+5 states (Default | Hover | Active | Disabled | Focus)
+
+Now what about checkboxes and radio buttons,well we can style these too so let's quickly go back to the HTML code and in there let's add an input which is of type checkbox where we also of course want to add a label which shows the text after the checkbox here and there we could maybe say accept terms and conditions.Also add radio button for SignUp and save it all.
+
+Before we move on to validation styles let’s understand what are different validation tools.
+
+> Data Validation
+Data validation is the process of ensuring that user input is clean, correct, and useful.
+
+### Typical validation tasks are:
+
+has the user filled in all required fields?
+has the user entered a valid date?
+has the user entered text in a numeric field?
+Most often, the purpose of data validation is to ensure correct user input.
+
+Validation can be defined by many different methods, and deployed in many different ways.
+
+Server side validation is performed by a web server, after input has been sent to the server.
+
+Client side validation is performed by a web browser, before input is sent to a web server.
+
+> Why jQuery ?
+Whatever your preferences are in terms of JavaScript frameworks and libraries, jQuery has played a big part in the JavaScript ecosystem.
+
+It used to be much more popular a few years ago, and now some of the needs of jQuery have been superseded by modern browsers (luckily!), but this JavaScript library is still used by a lot of people.
+
+> Why did jQuery become so popular in the first place? 
+First, jQuery was born in a world where JavaScript applications weren’t a thing. In the early-mid 2000s JavaScript was mainly used to power slideshows and other widgets that appeared inside a page, like image galleries, date pickers and so on. It wasn’t powerful enough to do a lot of things without being too slow (computers were slower too, of course).
+
+In this tutorial for this form validation we will be using jQuery plugin,the plugin offers a lot of features and also helps you define your own validation logic.
+
+Before we can start using the plugin in our fields, we have to include the necessary files in our project. There are two different files to include. The first is the core file, which includes the core features of the plugin, including everything from different validation methods to some custom selectors. The second file contains additional methods to validate inputs.
+Since this is a jQuery-based plugin, you will also need to add a link to the jQuery library.

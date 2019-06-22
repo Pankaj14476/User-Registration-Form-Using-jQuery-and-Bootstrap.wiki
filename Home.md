@@ -23,13 +23,13 @@ Utilities
 
 * Tip: In addition, jQuery has plugins for almost any task out there.
 
-## IF YOU SEARCH FOR HOW TO CREATE USER INPUT FORM USING jQuery AND BOOTSTRAP,YOU WILL come across many different approaches and libraries.HTML,CSS-in-JS libraries,Validation using Bootstrap Validators.You come across all of these in articles and blogs, tutorials.
+### IF YOU SEARCH FOR HOW TO CREATE USER INPUT FORM USING jQuery AND BOOTSTRAP,YOU WILL come across many different approaches and libraries.HTML,CSS-in-JS libraries,Validation using Bootstrap Validators.You come across all of these in articles and blogs, tutorials.
 
  How do we choose between them? Why do so many approaches exist in the first place? If you’re already comfortable with one method, why even consider moving to another?
 
 In this article, I’m going to take a look at the code I have used for creating registration form using Bootstrap and validating it using jQuery. I’ve worked on, comparing features from what I’ve actually encountered rather than summarizing the content.We will have a look at bootstrap forms also have a look at not just how we style forms in a beautiful way like this but also how we validate them and make sure that we provide good user feedback to ensure our users can really work with our forms in the way we want them to work with.
 
-> Getting Started
+## Getting Started
 
 This tutorial was created from a programmer’s perspective and If you have atleast some basic knowledge of HTML and CSS,It should help you get started with creating, organizing and maintaining a user registration form.
 
@@ -104,11 +104,6 @@ First, jQuery was born in a world where JavaScript applications weren’t a thin
 
 ![jQuery](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-EO4yt40CHycn2yO-Mzhg2LkoEywWs_L2lnlUYEn9kU-mzI)
 
-In this tutorial for this form validation we will be using jQuery plugin,the plugin offers a lot of features and also helps you define your own validation logic.
-
-Before we can start using the plugin in our fields, we have to include the necessary files in our project. There are two different files to include. The first is the core file, which includes the core features of the plugin, including everything from different validation methods to some custom selectors. The second file contains additional methods to validate inputs.
-Since this is a jQuery-based plugin, you will also need to add a link to the jQuery library.
-
 > Why jQuery and Javascript aren't same ?
 
 Since jQuery is nothing but a library of JavaScript, it cannot replace JavaScript. All jQuery code is JavaScript, but jQuery doesn’t include all the JavaScript code.
@@ -131,5 +126,16 @@ On the other hand, if I use jQuery,
  
 If you check the performance of the two, you can find that plain JavaScript is faster than jQuery for accessing DOM. But JavaScript can be slower when you write some complex logic given the fact that we may make major mistakes or use poor code which may lead to a performance hit. On the other hand, jQuery has been tested for years to use best and fast JavaScript codes.
  In my view, it is not right to compare the two or you cannot say one is better than the other. We need to use whichever is better suited to our requirement.
+
+![jQuery](https://cdn0.scrvt.com/scrival/f12614ef3f2b8cd8/1511c0b9ee15/v/62b28a8340e5/19-DOM-Filtering-with-jQuery.jpg)
  
- 
+In this tutorial for this form validation we will be using jQuery plugin,the plugin offers a lot of features and also helps you define your own validation logic.
+
+Before we can start using the plugin in our fields, we have to include the necessary files in our project. There are two different files to include. The first is the core file, which includes the core features of the plugin, including everything from different validation methods to some custom selectors. The second file contains additional methods to validate inputs.
+
+Since this is a jQuery-based plugin, you will also need to add a link to the jQuery library.
+
+First of all bootstrap offers a couple of helper classes which we can manually add to our elements to our form elements to change the appearance off the inputs,for example let me show you what I mean what we can do is we can go to an input let's say - the first name is validated and on the server so the form we submitted and on the server we found out that it's invalid.The first name is invalid now what we typically do is we send back the page from the server and we add CSS classes to the inputs which were incorrect to signal well that they were incorrect and to give the user some UI help in filling the form out correctly .So what we do is we go to that input which we want to mark invalid and add a validation condition.
+
+ ## Conclusion
+Finally,our User Registration Form is created and ready to be deployed.

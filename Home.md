@@ -46,12 +46,14 @@ Now we're going to create a Bootstrap template of User Registration Form by incl
 It's actually pretty straight forward first of all we add the form element not strictly required for bootstrap but semantically it makes sense to create a HTML form I guess and in there a typical form obviously has some inputs.let's say we add an input element type text and we could give that some name like maybe user name whatever you want to fetch eventually with that input and we could have another input maybe off type password and we could well fetch the user password so this would be like a typical standard form.
 
 Tip: Create a basic HTML form and add CSS and Bootstrap links to it
+
 ![HTML 5](https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-html/sta-je-html.jpg)
 
 Now we probably also want to have some labels to give the user an idea of what we actually want to get so we could add a label here for an element with the ID user name, so let's add that ID here too and this is not required by bootstrap this just semantically makes sense here and let's add another label in front of the password for an element with the ID password so let's add this ID here.
 Also add ID first name and last name along and keep it optional.Further add a checkbox of Terms and Conditions page and make it mandatory.
 
 * Tip: Create div’s of class “form-group” for every different ID’s.
+
 ![Div's](https://i.stack.imgur.com/KvsHF.png)
 
 > Text Styles properties that you can define within a text style:
@@ -113,7 +115,7 @@ Since jQuery is nothing but a library of JavaScript, it cannot replace JavaScrip
  
 One thing you should understand is that they are not two programming languages; instead, they both are JavaScript. jQuery is just optimized to do the common scripting functions with fewer lines of code.
 
-###1.  Lines of code
+1. Lines of code
  
 Many actions like Animate, Delay, Fade-In can be done using jQuery with very few lines of code. On the other hand, JavaScript will take lots of lines of code for the same.
  
@@ -125,7 +127,7 @@ If I use JavaScript,
 On the other hand, if I use jQuery,
  $('simple-li') 
 
-###2.  Performance
+2.  Performance
  
 If you check the performance of the two, you can find that plain JavaScript is faster than jQuery for accessing DOM. But JavaScript can be slower when you write some complex logic given the fact that we may make major mistakes or use poor code which may lead to a performance hit. On the other hand, jQuery has been tested for years to use best and fast JavaScript codes.
  In my view, it is not right to compare the two or you cannot say one is better than the other. We need to use whichever is better suited to our requirement.

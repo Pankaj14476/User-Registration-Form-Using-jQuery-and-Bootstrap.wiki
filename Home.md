@@ -58,10 +58,10 @@ Also add ID first name and last name along and keep it optional.Further add a ch
 
 > Text Styles properties that you can define within a text style:
 
-Font size
-Font weight
-Line-height
-Letter spacing
+* Font size
+* Font weight
+* Line-height
+* Letter spacing
 
 ### BUTTONS!
 Every system has different types of buttons to represent the importance of the actions. You can start having both primary and secondary buttons with only texts and one size, but the reality is that you’ll probably end up having to maintain something like this:

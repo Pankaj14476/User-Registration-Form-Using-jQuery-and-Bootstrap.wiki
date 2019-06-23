@@ -143,22 +143,41 @@ First of all bootstrap offers a couple of helper classes which we can manually a
 
 Layout 
 
-HTML
+### HTML
 Our design consists of a Bootstrap form with a couple of input fields and a submit button. For this example we have used 3 different types of input fields - a text input, a password input, and an email input.
-CSS
+### CSS
 We've also added some basic CSS styles to make the form a bit easier on the eyes
 
-Validation Types
+### Validation Types
 HTML5 offers a nice and easy way for inline validation, using input attributes. There is a large number of attributes available, we will only take a look at some of the most common. For a full list you can visit this excellent [MDN Guide](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#Attributes)
 
-required
+> required
+
 This attribute specifies that the input field can not be empty. It requires the user to enter something before submitting the form.
-Steps of Code Execution:
-First create a new HTML document and save it with name index.HTML
-Import bootstrap validate ASN to HTML document create a new element with classes container and margin 
-Create Row and Column element.
-Create a card element and a form element and input with label element and also create a more input field such as max text input UserName required,input password required,input email required,input first name,input last name.
-Create Div's of class type - "Form group" , further you can read about Div's at [MDN Div](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
+
+### Steps of Code Execution:
+
+* First create a new HTML document and save it with name index.HTML
+* Import bootstrap validate ASN to HTML document create a new element with classes container and margin 
+* Create Row and Column element.
+* Create a card element and a form element and input with label element and also create a more input field such as max text input UserName required,input password required,input email required,input first name,input last name.
+* Create Div's of class type - "Form group" , further you can read about Div's at [MDN Div](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
+*  We will also add labels to let the user understand input field specified.
+* Let's add some Javascript files(.js) for verification of our user registration form.[Javascript MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* To send a valid request we need to add bootstrap validators
+* Add a script code and you could outsource it into seperate file and I'll write it inline
+* Here we will get access to our form by using document query selector method and access my form by it's tag
+* Use query selectors as we have multiple classes
+* Now add event listener for the sign up event and provide a function that should be executed when this event occurs.
+* We will check whether our form is valid or not by calling check validity(a built in method offered by browser).[Check Validity MDN](https://developer.mozilla.org/en-US/docs/Web/API/HTMLSelectElement/checkValidity) and if it is false then our form is invalid
+* Then we can prevent default so that no request is sent.[Prevent default MDN](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault) as we are preventing the form if it's invalid.
+* Add was-validated class and add needs validation in line 15,that allows the bootstrap to assign the right style to elements of the input.
+* To let bootstrap understand that something is invalid add some built-in attributes to our input fields i.e is "required".
+* Add a button class for checking out the terms and conditions.[Buttons MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button)
+
+
+
+
 
 
  ## Conclusion

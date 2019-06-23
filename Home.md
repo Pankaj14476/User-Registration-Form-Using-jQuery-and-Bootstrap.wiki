@@ -141,21 +141,21 @@ First of all bootstrap offers a couple of helper classes which we can manually a
 
 > How does the Code Execution goes on ?
 
-Layout 
+### Layout 
 
-### HTML
+## HTML
 Our design consists of a Bootstrap form with a couple of input fields and a submit button. For this example we have used 3 different types of input fields - a text input, a password input, and an email input.
-### CSS
+## CSS
 We've also added some basic CSS styles to make the form a bit easier on the eyes
 
-### Validation Types
+## Validation Types
 HTML5 offers a nice and easy way for inline validation, using input attributes. There is a large number of attributes available, we will only take a look at some of the most common. For a full list you can visit this excellent [MDN Guide](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#Attributes)
 
 > required
 
 This attribute specifies that the input field can not be empty. It requires the user to enter something before submitting the form.
 
-### Steps of Code Execution:
+## Steps of Code Execution:
 
 * First create a new HTML document and save it with name index.HTML
 * Import bootstrap validate ASN to HTML document create a new element with classes container and margin 
@@ -174,11 +174,6 @@ This attribute specifies that the input field can not be empty. It requires the 
 * Add was-validated class and add needs validation in line 15,that allows the bootstrap to assign the right style to elements of the input.
 * To let bootstrap understand that something is invalid add some built-in attributes to our input fields i.e is "required".
 * Add a button class for checking out the terms and conditions.[Buttons MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button)
-
-
-
-
-
 
  ## Conclusion
 Finally,our User Registration Form is created and ready to be deployed.

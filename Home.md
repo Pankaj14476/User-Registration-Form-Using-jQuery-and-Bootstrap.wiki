@@ -157,7 +157,7 @@ This attribute specifies that the input field can not be empty. It requires the 
 
 ## Steps of Code Execution:
 
-* First create a new HTML document and save it with name index.HTML
+* First create a new HTML document and save it with name index file[Index MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Index)
 * Import bootstrap validate ASN to HTML document create a new element with classes container and margin 
 * Create Row and Column element.
 * Create a card element and a form element and input with label element and also create a more input field such as max text input UserName required,input password required,input email required,input first name,input last name.

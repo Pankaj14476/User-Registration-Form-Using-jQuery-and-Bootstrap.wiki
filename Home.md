@@ -157,13 +157,13 @@ This attribute specifies that the input field can not be empty. It requires the 
 
 ## Steps of Code Execution:
 
-* First create a new HTML document and save it with name index file[Index MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Index)
+* First create a new HTML document and save it with name index file [Index MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Index)
 * Import bootstrap validate ASN to HTML document create a new element with classes container and margin 
 * Create Row and Column element.
 * Create a card element and a form element and input with label element and also create a more input field such as max text input UserName required,input password required,input email required,input first name,input last name.
 * Create Div's of class type - "Form group" , further you can read about Div's at [MDN Div](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
 *  We will also add labels to let the user understand input field specified.
-* Let's add some Javascript files(.js) for verification of our user registration form.[Javascript MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* Let's add some Javascript files(.js) for verification of our user registration form. [Javascript MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 * To send a valid request we need to add bootstrap validators
 * Add a script code and you could outsource it into seperate file and I'll write it inline
 * Here we will get access to our form by using document query selector method and access my form by it's tag
